@@ -21,4 +21,4 @@ Material da série "Claude Code × Remotion" (workflow de produção com GSAP, D
 
 ---
 
-Parte do ecossistema [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-remotion-motion). Veja também o [curso de Remotion (81 templates)](https://linnoff88-dev.github.io/arckhe-claude-remotion-motion/remotion-templates/).
+Parte do ecossistema [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-remotion-motion). Veja também o [curso de Remotion (81 templates)](https://linnoff88-dev.github.io/arckhe-claude-remotion-motion/).
